@@ -1,0 +1,16 @@
+ZORTEA BROWSER - PROJETO COM ANDROID CI
+
+Este pacote inclui o projeto Android e o workflow .github/workflows/android.yml.
+
+IMPORTANTE:
+- Esta versão NÃO depende do arquivo gradlew: o workflow instala Gradle 8.9 diretamente no GitHub Actions e executa `gradle assembleDebug`.
+- Por isso, NÃO escolha a configuração automática de Android CI do GitHub que tenta executar ./gradlew.
+- Envie todos os arquivos e pastas deste ZIP para a raiz do repositório, mantendo a pasta .github.
+- Faça commit na branch main (ou master).
+- Abra a aba Ações e execute Android CI se não iniciar automaticamente.
+- O APK, se a compilação passar, ficará em Artifacts com o nome ZorteaBrowser-APK.
+
+LIMITAÇÕES:
+- O projeto foi estruturado, mas não foi compilado neste ambiente.
+- YouTube, Netflix e Premiere abrem em WebView; a reprodução pode ser bloqueada pelos próprios serviços por DRM, compatibilidade ou políticas do app/site.
+- O botão de transmissão não implementa Chromecast/Miracast; a transmissão depende dos recursos nativos da TV.
